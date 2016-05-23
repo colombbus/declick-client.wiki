@@ -9,8 +9,8 @@
     
     from pprint import pprint
     
-    CONFIGJSON = "/home/declick/www/client/resources/config.json"
-    CONFIGJSONDIST = "/home/declick/www/client/resources/config.dist.json"
+    CONFIGJSON = "/server/declick-client/resources/config.json"
+    CONFIGJSONDIST = "/server/declick-client/resources/config.dist.json"
     
     def updateJson():
      # get old version from the config.json
